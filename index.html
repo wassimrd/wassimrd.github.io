@@ -1,204 +1,41 @@
-<!DOCTYPE html>
-<html lang="ar">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wassim Store</title>
-
-<style>
-body {
-  margin:0;
-  font-family: Arial;
-  background:#0f172a;
-  color:white;
-}
-
-/* Navbar */
-.nav {
-  display:flex;
-  justify-content:space-between;
-  padding:15px;
-  background:#020617;
-}
-
-.logo {
-  font-size:22px;
-  font-weight:bold;
-  color:#38bdf8;
-}
-
-/* Hero */
-.hero {
-  text-align:center;
-  padding:60px;
-  animation:fadeIn 1s ease;
-}
-
-.hero h1 {
-  font-size:40px;
-}
-
-.hero button {
-  padding:12px 25px;
-  background:#38bdf8;
-  border:none;
-  border-radius:10px;
-  cursor:pointer;
-  transition:0.3s;
-}
-
-.hero button:hover {
-  background:#0ea5e9;
-  transform:scale(1.1);
-}
-
-/* PRODUCTS */
-.products {
-  display:flex;
-  overflow-x:auto;
-  gap:20px;
-  padding:20px;
-  scroll-behavior:smooth;
-}
-
-.products::-webkit-scrollbar {
-  display:none;
-}
-
-.card {
-  min-width:220px;
-  background:#1e293b;
-  padding:15px;
-  border-radius:15px;
-  transition:0.3s;
-  animation:fadeUp 0.7s ease;
-}
-
-.card:hover {
-  transform:scale(1.08);
-}
-
-.card img {
-  width:100%;
-  border-radius:10px;
-}
-
-.price {
-  color:#38bdf8;
-  font-weight:bold;
-}
-
-/* Button */
-.buy {
-  margin-top:10px;
-  width:100%;
-  padding:10px;
-  background:#38bdf8;
-  border:none;
-  border-radius:10px;
-  cursor:pointer;
-  transition:0.3s;
-}
-
-.buy:hover {
-  background:#0ea5e9;
-}
-
-/* Animations */
-@keyframes fadeIn {
-  from {opacity:0;}
-  to {opacity:1;}
-}
-
-@keyframes fadeUp {
-  from {
-    opacity:0;
-    transform:translateY(20px);
-  }
-  to {
-    opacity:1;
-    transform:translateY(0);
-  }
-}
-</style>
-</head>
-
-<body>
-
-<div class="nav">
-  <div class="logo">Wassim Store</div>
-  <div>Home | Shop | Contact</div>
-</div>
-
-<div class="hero">
-  <h1>مرحبا بك فالمتجر ديالك 🔥</h1>
-  <p>أفضل المنتجات بأثمنة رائعة</p>
-  <button onclick="scrollProducts()">تسوق الآن</button>
-</div>
-
 <div class="products" id="products">
 
   <div class="card">
-    <img src="https://ae01.alicdn.com/kf/S71d6f9a.jpg">
-    <h3>Wireless Earbuds</h3>
+    <img src="https://ae01.alicdn.com/kf/H0d7b9c7d0a.jpg">
+    <h3>Wireless Bluetooth Earbuds</h3>
     <p class="price">$12.99</p>
-    <a href="https://www.aliexpress.com/" target="_blank">
-      <button class="buy">Buy Now</button>
+    <a href="https://www.aliexpress.com/item/1005007168847478.html?sourceType=570&pdp_ext_f=%7B%22ship_from%22%3A%22CN%22%2C%22sku_id%22%3A%2212000039682467522%22%7D&scm=1007.41618.284495.0&scm_id=1007.41618.284495.0&scm-url=1007.41618.284495.0&pvid=20701f93-6e0b-4c8e-a47c-7acba5340d93&utparam=%257B%2522process_id%2522%253A%2522standard-portal-process-2%2522%252C%2522x_object_type%2522%253A%2522product%2522%252C%2522pvid%2522%253A%2522d421d4d5-9c2e-4c09-8710-f80626a6e503%2522%252C%2522belongs%2522%253A%255B%257B%2522floor_id%2522%253A%252220163391390%2522%252C%2522id%2522%253A%252237091966%2522%252C%2522type%2522%253A%2522dataset%2522%257D%252C%257B%2522id_list%2522%253A%255B%255D%252C%2522type%2522%253A%2522gbrain%2522%257D%255D%252C%2522pageSize%2522%253A%252210%2522%252C%2522language%2522%253A%2522en%2522%252C%2522scm%2522%253A%25221007.41618.284495.0%2522%252C%2522countryId%2522%253A%2522MA%2522%252C%2522scene%2522%253A%2522NN%2522%252C%2522tpp_buckets%2522%253A%252231618%25230%2523284495%25230_31618%252327097%2523534533%25233_31618%252359881%2523535134%252315%2522%252C%2522x_object_id%2522%253A%25221005007168847478%2522%257D&_t=%252Cscm-url%253A1007.41618.284495.0%252Cpvid%253A20701f93-6e0b-4c8e-a47c-7acba5340d93&pdp_npi=6%40dis%21MAD%21MAD+257.35%21MAD+109.51%21%21%21176.11%2174.94%21%4021038e6617767258773807420e36d1%2112000039682467522%21gnn%21MA%21%21X%211%210%21c%3A570&nnNewStyle=true&channel=nnGlobal&mainPicRatio=1&spm=a2g0n.tm1000015626.9985903720.d0&_target=blank&browser_id=d9ea0be57c4f42619f2d1a3b18f9f943&aff_trace_key=&aff_platform=msite" target="_blank">
+      <button class="buy">Buy from AliExpress</button>
     </a>
   </div>
 
   <div class="card">
-    <img src="https://ae01.alicdn.com/kf/Sa2c9d1b.jpg">
-    <h3>Smart Watch</h3>
-    <p class="price">$18.50</p>
-    <a href="https://www.aliexpress.com/" target="_blank">
-      <button class="buy">Buy Now</button>
+    <img src="https://ae01.alicdn.com/
+
+kf/Hf2c9f1a3b1.jpg">
+    <h3>Men Luxury Watch</h3>
+    <p class="price">$19.50</p>
+    <a href="https://www.aliexpress.com/item/100500xxxxx2.html" target="_blank">
+      <button class="buy">Buy from AliExpress</button>
     </a>
   </div>
 
   <div class="card">
-    <img src="https://ae01.alicdn.com/kf/Sabc123.jpg">
-    <h3>Running Shoes</h3>
+    <img src="https://ae01.alicdn.com/kf/Hb123abc45.jpg">
+    <h3>Running Sneakers</h3>
     <p class="price">$25.00</p>
-    <a href="https://www.aliexpress.com/" target="_blank">
-      <button class="buy">Buy Now</button>
+    <a href="https://www.aliexpress.com/item/100500xxxxx3.html" target="_blank">
+      <button class="buy">Buy from AliExpress</button>
     </a>
   </div>
 
   <div class="card">
-    <img src="https://ae01.alicdn.com/kf/Sphone321.jpg">
-    <h3>Android Phone</h3>
+    <img src="https://ae01.alicdn.com/kf/Hphone123.jpg">
+    <h3>Android Smartphone</h3>
     <p class="price">$110.00</p>
-    <a href="https://www.aliexpress.com/" target="_blank">
-      <button class="buy">Buy Now</button>
-    </a>
-  </div>
-
-  <div class="card">
-    <img src="https://ae01.alicdn.com/kf/Slamp456.jpg">
-    <h3>LED Desk Lamp</h3>
-    <p class="price">$15.00</p>
-    <a href="https://www.aliexpress.com/" target="_blank">
-      <button class="buy">Buy Now</button>
-    </a>
-  </div>
-
-  <div class="card">
-    <img src="https://ae01.alicdn.com/kf/Sbag789.jpg">
-    <h3>Backpack</h3>
-    <p class="price">$22.00</p>
-    <a href="https://www.aliexpress.com/" target="_blank">
-      <button class="buy">Buy Now</button>
+    <a href="https://www.aliexpress.com/item/100500xxxxx4.html" target="_blank">
+      <button class="buy">Buy from AliExpress</button>
     </a>
   </div>
 
 </div>
-
-<script>
-function scrollProducts() {
-  document.getElementById("products").scrollIntoView({behavior: "smooth"});
-}
-</script>
-
-</body>
-</html>
